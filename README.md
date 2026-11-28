@@ -93,3 +93,25 @@ Figures are available in the portfolio case study linked above.
 - **K-means and PCA:** The projection displays two clusters; it does not establish clinical categories.
 
 - **Confusion matrices:** The three models predict the positive class frequently, with many false positives.
+
+<!-- PROJECT-GALLERY-START -->
+
+## Project Gallery
+
+### Ettizan Confusion Matrices
+
+![Ettizan Confusion Matrices](assets/ettizan-confusion-matrices.png)
+
+### Ettizan Elbow Method
+
+![Ettizan Elbow Method](assets/ettizan-elbow-method.png)
+
+### Ettizan Kmeans Pca
+
+![Ettizan Kmeans Pca](assets/ettizan-kmeans-pca.png)
+
+### Ettizan Roc Curve
+
+![Ettizan Roc Curve](assets/ettizan-roc-curve.png)
+
+<!-- PROJECT-GALLERY-END -->
