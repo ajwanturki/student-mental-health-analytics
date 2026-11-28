@@ -98,20 +98,32 @@ Figures are available in the portfolio case study linked above.
 
 ## Project Gallery
 
-### Ettizan Confusion Matrices
+### Confusion matrices
 
-![Ettizan Confusion Matrices](assets/ettizan-confusion-matrices.png)
+![Confusion matrices](assets/ettizan-confusion-matrices.png)
 
-### Ettizan Elbow Method
+The three models predict the positive class frequently, with many false positives.
 
-![Ettizan Elbow Method](assets/ettizan-elbow-method.png)
+### Elbow method
 
-### Ettizan Kmeans Pca
+![Elbow method](assets/ettizan-elbow-method.png)
 
-![Ettizan Kmeans Pca](assets/ettizan-kmeans-pca.png)
+The largest decrease in WCSS occurs between one and two clusters.
 
-### Ettizan Roc Curve
+### K-means and PCA
 
-![Ettizan Roc Curve](assets/ettizan-roc-curve.png)
+![K-means and PCA](assets/ettizan-kmeans-pca.png)
+
+The projection displays two clusters; it does not establish clinical categories.
+
+### ROC comparison
+
+![ROC comparison](assets/ettizan-roc-curve.png)
+
+AUC values of 0.58, 0.55 and 0.55 indicate limited discrimination.
 
 <!-- PROJECT-GALLERY-END -->
+
+
+<!-- PORTFOLIO-LINK -->
+[Read the full case study](https://ajwanturki.github.io/projects/student-depression.html)
